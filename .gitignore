@@ -1,0 +1,28 @@
+# Logs (auto-created on first run)
+logs/
+*.log
+
+# Local registry — keep your own sites private; ship empty registry instead
+# registry.json
+registry.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS / build artifacts
+*.bak
+*.tmp
