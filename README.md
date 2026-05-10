@@ -1,6 +1,6 @@
 # site-monitor
 
-通用通知/公告类网站监控 skill — 为 [Claude Code](https://docs.claude.com/en/docs/claude-code) 设计。
+通用通知/公告类网站监控 skill — 为 [Claude Code](https://docs.claude.com/en/docs/claude-code)、 Codex等设计。
 
 丢一个列表页 URL 进来，自动探测抓取方式与解析器，存入注册表；之后定期拉取最近 N 天的新条目。
 
